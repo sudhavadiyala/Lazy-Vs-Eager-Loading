@@ -14,6 +14,6 @@ public class TeamService {
     private TeamRepo teamRepo;
 
     public Team getTeamDetails(UUID teamId) {
-        return null;
+        return teamRepo.findById(teamId).get();
     }
 }

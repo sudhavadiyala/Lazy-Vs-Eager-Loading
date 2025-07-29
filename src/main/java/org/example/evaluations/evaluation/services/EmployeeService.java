@@ -12,6 +12,6 @@ public class EmployeeService {
     private EmployeeRepo employeeRepo;
 
     public Employee getEmployeeDetails(Long empId) {
-        return null;
+        return employeeRepo.findById(empId).get();
     }
 }
