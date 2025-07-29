@@ -2,6 +2,7 @@ package org.example.evaluations.evaluation.models;
 
 import lombok.Data;
 
+import java.math.BigInteger;
 import java.util.List;
 import java.util.UUID;
 
@@ -15,7 +16,7 @@ import jakarta.persistence.OneToMany;
 @Entity
 public class Team {
     @Id
-    private UUID id;
+    private BigInteger id;
 
     @OneToMany(fetch = FetchType.LAZY)
     @MapsId("id")
