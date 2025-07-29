@@ -24,7 +24,6 @@ public class Employee {
     private Double costToCompany;
 
     @ManyToOne
-    @JoinColumn(name = "employee_id")
     @MapsId("id")
     private Team team;
 

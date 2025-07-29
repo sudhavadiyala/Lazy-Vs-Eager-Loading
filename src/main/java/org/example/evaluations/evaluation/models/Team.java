@@ -8,6 +8,7 @@ import java.util.UUID;
 import jakarta.persistence.Entity;
 import jakarta.persistence.FetchType;
 import jakarta.persistence.Id;
+import jakarta.persistence.MapsId;
 import jakarta.persistence.OneToMany;
 
 @Data
@@ -17,6 +18,7 @@ public class Team {
     private UUID id;
 
     @OneToMany(mappedBy = "team", fetch = FetchType.LAZY)
+    @MapsId("id")
     private List<Employee> employees;
 
     private Double budget;
