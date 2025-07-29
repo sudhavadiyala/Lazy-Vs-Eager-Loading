@@ -27,6 +27,6 @@ public class Employee {
     @MapsId("id")
     private Team team;
 
-    @OneToMany(mappedBy = "employee", fetch = FetchType.EAGER)
+    @OneToMany(fetch = FetchType.EAGER)
     List<IdentityProof> proofs;
 }

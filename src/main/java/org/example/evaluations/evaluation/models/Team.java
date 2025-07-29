@@ -17,7 +17,7 @@ public class Team {
     @Id
     private UUID id;
 
-    @OneToMany(mappedBy = "team", fetch = FetchType.LAZY)
+    @OneToMany(fetch = FetchType.LAZY)
     @MapsId("id")
     private List<Employee> employees;
 
