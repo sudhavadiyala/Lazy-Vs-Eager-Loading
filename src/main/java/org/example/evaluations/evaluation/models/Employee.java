@@ -23,7 +23,7 @@ public class Employee {
 
     private Double costToCompany;
 
-    @ManyToOne(fetch = FetchType.LAZY)
+    @ManyToOne
     @JoinColumn(name = "employee_id")
     @MapsId("team_id")
     private Team team;
