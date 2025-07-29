@@ -25,7 +25,7 @@ public class Employee {
 
     @ManyToOne
     @JoinColumn(name = "employee_id")
-    @MapsId("team_id")
+    @MapsId("id")
     private Team team;
 
     @OneToMany(mappedBy = "employee", fetch = FetchType.EAGER)
