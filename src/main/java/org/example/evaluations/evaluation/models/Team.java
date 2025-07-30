@@ -16,10 +16,9 @@ import jakarta.persistence.OneToMany;
 @Entity
 public class Team {
     @Id
-    private BigInteger id;
+    private UUID id;
 
-    @OneToMany(fetch = FetchType.LAZY)
-    @MapsId("id")
+    @OneToMany(mappedBy = "team", fetch = FetchType.LAZY)
     private List<Employee> employees;
 
     private Double budget;

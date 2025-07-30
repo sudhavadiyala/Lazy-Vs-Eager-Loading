@@ -24,9 +24,9 @@ public class Employee {
     private Double costToCompany;
 
     @ManyToOne
-    @MapsId("id")
+    @JoinColumn(name = "team_id")
     private Team team;
 
-    @OneToMany(fetch = FetchType.EAGER)
+    @OneToMany(mappedBy = "employee", fetch = FetchType.EAGER)
     List<IdentityProof> proofs;
 }
