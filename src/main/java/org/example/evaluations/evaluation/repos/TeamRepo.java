@@ -10,5 +10,5 @@ import org.springframework.stereotype.Repository;
 @Repository
 public interface TeamRepo extends JpaRepository<Team, Long>{
 
-    //public Optional<Team> findById(UUID id);
+    public Optional<Team> findById(UUID id);
 }
